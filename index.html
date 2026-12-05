@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MailKalender – Android-App für Gmail und Google Kalender</title>
+  <meta name="description" content="MailKalender: private Android-App mit Widgets für Gmail-Mails und Google-Termine. Ohne eigenen Server, ohne Werbung.">
+  <!-- Nur falls Google einen Nachweis für die Website verlangt (Search Console, Methode „HTML-Tag“):
+       die Zeile von Google genau hier einfügen, z. B.
+       <meta name="google-site-verification" content="..."> -->
+  <style>
+    :root { color-scheme: light dark; --accent: #1a73e8; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+           max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { margin-bottom: 0; }
+    .sub { margin-top: 4px; opacity: .75; }
+    a { color: var(--accent); }
+    ul { padding-left: 1.2em; }
+    li { margin-bottom: 4px; }
+    .box { border: 1px solid #8885; border-radius: 12px; padding: 4px 16px; }
+    footer { margin-top: 48px; font-size: .9em; opacity: .75; }
+  </style>
+</head>
+<body>
+  <h1>MailKalender</h1>
+  <p class="sub">Android-App mit Widgets für Gmail-Mails und Google-Termine</p>
+
+  <p>MailKalender ist eine private Android-App für den Eigengebrauch. Sie zeigt Mails aus den eigenen
+     Gmail-Konten und Termine aus den Kalendern des Geräts in der App und in frei einstellbaren
+     Startbildschirm-Widgets an. Mails und Termine lassen sich direkt dort bearbeiten.
+     Die App wird nicht im Play Store angeboten und ist kostenlos.</p>
+
+  <h2>Funktionen</h2>
+  <ul>
+    <li>Mehrere Gmail-Konten, eigene Filter (Gmail-Suche), ein Widget pro Konto oder alle Konten zusammen</li>
+    <li>Aktionen direkt im Widget: gelesen, als Werbung einsortieren, löschen, wichtig, antworten, weiterleiten –
+        mit Rückgängig</li>
+    <li>Benachrichtigungen nach eigenen Regeln, Schnellantworten, „Später erinnern“, Entwürfe, Mehrfachauswahl</li>
+    <li>Termine anzeigen, anlegen, bearbeiten und löschen, Erinnerungen, Einladungen beantworten,
+        Countdown und Beitreten-Knopf für Online-Meetings</li>
+    <li>Kleines „Heute“-Widget mit nächstem Termin und ungelesenen Mails</li>
+  </ul>
+
+  <h2>Wofür die App Zugriff auf Google-Daten braucht</h2>
+  <div class="box">
+    <p>Nach der Anmeldung bittet die App um die Google-Berechtigung, Gmail zu lesen und zu ändern
+       (<code>https://www.googleapis.com/auth/gmail.modify</code>). Damit zeigt sie die Mails an und führt
+       die Aktionen aus, die du selbst antippst: als gelesen markieren, Labels setzen (z. B. „Werbung“),
+       in den Papierkorb verschieben, Antworten und Entwürfe senden oder speichern.
+       Gelöschte Mails landen im Gmail-Papierkorb; gesendet wird nur, was du selbst abschickst.</p>
+    <p>Termine liest und schreibt die App über den Kalender des Android-Geräts.</p>
+  </div>
+
+  <h2>Datenschutz</h2>
+  <p>Die App arbeitet ohne eigenen Server: Mails und Termine werden nur auf deinem Gerät verarbeitet,
+     nicht an den Entwickler oder an Dritte weitergegeben, nicht verkauft und nicht für Werbung genutzt.
+     Einzelheiten stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+  <h2>Kontakt</h2>
+  <p>[DEIN NAME] · <a href="mailto:[DEINE E-MAIL]">[DEINE E-MAIL]</a></p>
+
+  <footer>
+    <a href="datenschutz.html">Datenschutzerklärung</a> ·
+    MailKalender ist kein Produkt von Google. Gmail und Google Kalender sind Marken von Google LLC.
+  </footer>
+</body>
+</html>
